@@ -1,0 +1,54 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"Coolmove876"
+		],
+		"generated_with": {
+
+		}
+	},
+	"header": {
+		"name": "Arvumb Dungeon",
+		"description": "Formated for simple Dungeon",
+		"min_engine_version": [
+			1,
+			21,
+			131
+		],
+		"uuid": "fa93ca73-fbfa-4bbf-95c7-6317551c94e1",
+		"version": [
+			1,
+			0,
+			1
+		]
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "c8c02ba5-d88c-4b5e-a7ef-b951766f1e2d",
+			"version": [
+				1,
+				0,
+				0
+			]
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "a248f56b-6c73-4ee6-ad71-2410cc45400d",
+			"entry": "scripts/index.js",
+			"version":[1,0,0]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "0a29b4e0-2489-40ad-b9ad-8138085a8e83",
+			"version": [
+				1,
+				0,
+				1
+			]
+		}
+	]
+}
